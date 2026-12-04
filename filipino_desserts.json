@@ -1,0 +1,214 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Halo-halo",
+      "description": "A colorful and refreshing Filipino favorite.",
+      "image": "halo_halo",
+      "prepTimeMinutes": 25,
+      "cookTimeMinutes": 0,
+      "servings": 4,
+      "ingredients": [
+        "Shaved ice",
+        "Evaporated milk",
+        "Sweetened banana",
+        "Sweetened beans",
+        "Nata de coco",
+        "Kaong",
+        "Ube halaya",
+        "Leche flan",
+        "Ube ice cream"
+      ],
+      "instructions": [
+        "Prepare all the sweetened ingredients.",
+        "Place the ingredients in a tall serving glass.",
+        "Add shaved ice until the glass is almost full.",
+        "Pour evaporated milk over the ice.",
+        "Top with leche flan and ube ice cream.",
+        "Serve immediately."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Leche Flan",
+      "description": "A smooth custard with golden caramel.",
+      "image": "leche_flan",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 45,
+      "servings": 6,
+      "ingredients": [
+        "10 egg yolks",
+        "1 can condensed milk",
+        "1 can evaporated milk",
+        "1 teaspoon vanilla extract",
+        "1 cup white sugar"
+      ],
+      "instructions": [
+        "Melt sugar in a pan until it becomes golden caramel.",
+        "Pour the caramel into a llanera.",
+        "Mix egg yolks, condensed milk, evaporated milk, and vanilla.",
+        "Strain the mixture into the prepared llanera.",
+        "Cover with foil and steam for about 45 minutes.",
+        "Cool completely before serving."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ube Halaya",
+      "description": "A creamy purple yam delicacy.",
+      "image": "ube_halaya",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 40,
+      "servings": 6,
+      "ingredients": [
+        "2 cups grated purple yam",
+        "1 can condensed milk",
+        "1 can coconut milk",
+        "1/2 cup evaporated milk",
+        "1/4 cup butter",
+        "1/2 cup sugar"
+      ],
+      "instructions": [
+        "Cook the grated purple yam until tender.",
+        "Combine coconut milk, condensed milk, and evaporated milk in a pan.",
+        "Add the cooked purple yam and sugar.",
+        "Stir continuously over low heat.",
+        "Add butter and continue stirring until thick.",
+        "Transfer to a container and let it cool."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bibingka",
+      "description": "A traditional rice cake with a soft texture.",
+      "image": "bibingka",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 30,
+      "servings": 6,
+      "ingredients": [
+        "2 cups rice flour",
+        "1/2 cup sugar",
+        "1 tablespoon baking powder",
+        "1 cup coconut milk",
+        "2 eggs",
+        "1/4 cup melted butter",
+        "Salted eggs",
+        "Grated cheese",
+        "Banana leaves"
+      ],
+      "instructions": [
+        "Mix rice flour, sugar, and baking powder in a bowl.",
+        "Add coconut milk, eggs, and melted butter.",
+        "Mix until the batter becomes smooth.",
+        "Line a baking pan with banana leaves.",
+        "Pour the batter into the pan.",
+        "Add salted eggs and grated cheese on top.",
+        "Bake until cooked and lightly golden."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Buko Pandan",
+      "description": "A cool and creamy coconut dessert.",
+      "image": "buko_pandan",
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 10,
+      "servings": 6,
+      "ingredients": [
+        "2 cups young coconut strips",
+        "1 pack pandan-flavored gulaman",
+        "1 can condensed milk",
+        "1 pack all-purpose cream",
+        "1 cup nata de coco",
+        "1/2 cup evaporated milk"
+      ],
+      "instructions": [
+        "Prepare the pandan gulaman according to the package instructions.",
+        "Allow the gulaman to cool and cut it into cubes.",
+        "Combine young coconut, gulaman, and nata de coco.",
+        "Add condensed milk, cream, and evaporated milk.",
+        "Mix all ingredients thoroughly.",
+        "Refrigerate until cold before serving."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Puto Cheese",
+      "description": "Fluffy steamed rice cakes with cheesy toppings.",
+      "image": "puto_cheese",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "servings": 8,
+      "ingredients": [
+        "2 cups rice flour",
+        "3/4 cup sugar",
+        "1 tablespoon baking powder",
+        "1 1/2 cups coconut milk",
+        "1 egg",
+        "1/4 cup melted butter",
+        "Cheese slices"
+      ],
+      "instructions": [
+        "Combine rice flour, sugar, and baking powder.",
+        "Add coconut milk, egg, and melted butter.",
+        "Mix until smooth.",
+        "Pour the batter into greased puto molds.",
+        "Place cheese slices on top.",
+        "Steam for about 20 minutes.",
+        "Allow to cool slightly before removing from molds."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kutsinta",
+      "description": "Chewy and slightly sweet steamed rice cakes usually served with grated coconut.",
+      "image": "kutsinta",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 30,
+      "servings": 8,
+      "ingredients": [
+        "1 cup all-purpose flour",
+        "1 cup rice flour",
+        "1 cup brown sugar",
+        "2 cups water",
+        "1 teaspoon lye water",
+        "1 teaspoon annatto powder",
+        "Grated coconut"
+      ],
+      "instructions": [
+        "Dissolve brown sugar in water.",
+        "Combine all-purpose flour and rice flour in a bowl.",
+        "Add the sugar mixture and annatto powder.",
+        "Add lye water and mix thoroughly.",
+        "Pour the mixture into greased molds.",
+        "Steam for about 30 minutes.",
+        "Cool before removing from molds and serve with grated coconut."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Biko",
+      "description": "A sticky rice cake cooked with coconut milk and brown sugar, often topped with latik.",
+      "image": "biko",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 45,
+      "servings": 8,
+      "ingredients": [
+        "2 cups glutinous rice",
+        "2 cups coconut milk",
+        "1 cup brown sugar",
+        "1/2 teaspoon salt",
+        "Latik for topping"
+      ],
+      "instructions": [
+        "Wash the glutinous rice and cook until tender.",
+        "Combine coconut milk and brown sugar in a pan.",
+        "Cook until the sugar dissolves.",
+        "Add the cooked rice to the coconut milk mixture.",
+        "Stir continuously until thick and sticky.",
+        "Transfer to a greased tray.",
+        "Top with latik and allow to cool before serving."
+      ]
+    }
+  ]
+}
