@@ -3,7 +3,7 @@
     {
       "id": 1,
       "name": "Halo-Halo",
-      "description": "Halo-Halo is a popular Filipino shaved ice dessert made with a colorful combination of sweetened fruits, beans, jellies, and other local delicacies. It is finished with evaporated milk, leche flan, and ube ice cream, making it a refreshing and delicious treat.",
+      "description": "A refreshing treat made with shaved ice, sweetened fruits, beans, jellies, milk, and delicious toppings."
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/halo_halo.jpg",
       "prepTimeMinutes": 25,
       "cookTimeMinutes": 0,
@@ -32,7 +32,7 @@
     {
       "id": 2,
       "name": "Leche Flan",
-      "description": "Leche Flan is a traditional Filipino custard dessert known for its smooth, creamy texture and rich caramel topping. It is prepared using egg yolks, condensed milk, and evaporated milk, then steamed until perfectly set.",
+      "description": "A creamy custard dessert made with egg yolks, milk, and sweet caramel sauce.",  
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/leche_flan.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 45,
@@ -59,7 +59,7 @@
     {
       "id": 3,
       "name": "Ube Halaya",
-      "description": "Ube Halaya is a beloved Filipino delicacy made from purple yam cooked with coconut milk, condensed milk, and butter. It has a naturally sweet flavor, a vibrant purple color, and a thick, creamy consistency that makes it perfect as a dessert or filling for other Filipino treats.",
+      "description": "A sweet delicacy made from purple yam, milk, and butter, known for its rich and creamy texture." ,     
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/9b701e0ae36c415fdc754f542899848c379e4dfb/ube_halaya.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 40,
@@ -87,7 +87,7 @@
     {
       "id": 4,
       "name": "Bibingka",
-      "description": "Bibingka is a traditional Filipino rice cake commonly enjoyed during the Christmas season. It is made with rice flour and coconut milk, then baked until soft and lightly golden. It is traditionally topped with salted eggs, grated cheese, and butter for a delicious combination of sweet and savory flavors.",
+      "description": "A traditional rice cake made with rice flour and coconut milk, topped with salted egg and cheese.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/bibingka.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 30,
@@ -118,7 +118,7 @@
     {
       "id": 5,
       "name": "Buko Pandan",
-      "description": "Buko Pandan is a refreshing Filipino dessert made with young coconut strips, pandan-flavored gelatin, and a creamy milk mixture. Its sweet coconut flavor and soft gelatin cubes make it a popular chilled dessert for family gatherings and special occasions.",
+      "description": "A chilled treat made with young coconut, pandan jelly, and a creamy milk mixture.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/9b701e0ae36c415fdc754f542899848c379e4dfb/buko_pandan.jpg",
       "prepTimeMinutes": 20,
       "cookTimeMinutes": 10,
@@ -146,7 +146,7 @@
     {
       "id": 6,
       "name": "Puto Cheese",
-      "description": "Puto Cheese is a soft and fluffy Filipino steamed rice cake topped with slices of cheese. It has a mildly sweet flavor complemented by the savory taste of cheese, making it a popular snack and merienda enjoyed by many Filipino families.",
+      "description": "A soft and fluffy steamed rice cake topped with cheese, perfect for merienda.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/puto_cheese.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 20,
@@ -176,7 +176,7 @@
     {
       "id": 7,
       "name": "Kutsinta",
-      "description": "Kutsinta is a traditional Filipino steamed rice cake known for its soft, chewy, and slightly sweet texture. It gets its distinct orange-brown color from annatto and is commonly served with freshly grated coconut as a topping.",
+      "description": "A chewy steamed rice cake with a sweet flavor, commonly topped with grated coconut.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/kutsinta.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 30,
@@ -206,7 +206,7 @@
     {
       "id": 8,
       "name": "Biko",
-      "description": "Biko is a classic Filipino sticky rice cake made with glutinous rice, coconut milk, and brown sugar. It has a rich, sweet, and chewy texture and is often finished with golden latik on top. This traditional dessert is commonly prepared for celebrations and family gatherings.",
+      "description": "A sweet sticky rice cake made with coconut milk and brown sugar, usually topped with latik.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/biko.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 45,
