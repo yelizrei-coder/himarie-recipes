@@ -3,7 +3,7 @@
     {
       "id": 1,
       "name": "Halo-Halo",
-      "description": "A refreshing treat made with shaved ice, sweetened fruits, beans, jellies, milk, and delicious toppings.",
+      "description": "A colorful mix of shaved ice, sweet fruits, jellies, and creamy toppings.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/halo_halo.jpg",
       "prepTimeMinutes": 25,
       "cookTimeMinutes": 0,
@@ -32,7 +32,7 @@
     {
       "id": 2,
       "name": "Leche Flan",
-      "description": "A creamy custard dessert made with egg yolks, milk, and sweet caramel sauce.",  
+      "description": "A silky smooth custard topped with rich golden caramel.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/leche_flan.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 45,
@@ -59,7 +59,7 @@
     {
       "id": 3,
       "name": "Ube Halaya",
-      "description": "A sweet delicacy made from purple yam, milk, and butter, known for its rich and creamy texture.",     
+      "description": "A rich and creamy purple yam delicacy with a sweet flavor.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/9b701e0ae36c415fdc754f542899848c379e4dfb/ube_halaya.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 40,
@@ -87,7 +87,7 @@
     {
       "id": 4,
       "name": "Bibingka",
-      "description": "A traditional rice cake made with rice flour and coconut milk, topped with salted egg and cheese.",
+      "description": "A soft and fluffy rice cake topped with cheese and salted egg.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/bibingka.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 30,
@@ -118,7 +118,7 @@
     {
       "id": 5,
       "name": "Buko Pandan",
-      "description": "A chilled treat made with young coconut, pandan jelly, and a creamy milk mixture.",
+      "description": "A refreshing blend of young coconut, pandan jelly, and cream.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/9b701e0ae36c415fdc754f542899848c379e4dfb/buko_pandan.jpg",
       "prepTimeMinutes": 20,
       "cookTimeMinutes": 10,
@@ -146,7 +146,7 @@
     {
       "id": 6,
       "name": "Puto Cheese",
-      "description": "A soft and fluffy steamed rice cake topped with cheese, perfect for merienda.",
+      "description": "A fluffy steamed rice cake topped with melted cheese.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/puto_cheese.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 20,
@@ -176,7 +176,7 @@
     {
       "id": 7,
       "name": "Kutsinta",
-      "description": "A chewy steamed rice cake with a sweet flavor, commonly topped with grated coconut.",
+      "description": "A sweet and chewy rice cake best enjoyed with grated coconut.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/kutsinta.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 30,
@@ -206,7 +206,7 @@
     {
       "id": 8,
       "name": "Biko",
-      "description": "A sweet sticky rice cake made with coconut milk and brown sugar, usually topped with latik.",
+      "description": "A sweet and sticky rice cake made with coconut milk and topped with latik.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/biko.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 45,
