@@ -3,7 +3,7 @@
     {
       "id": 1,
       "name": "Halo-Halo",
-      "description": "A refreshing treat made with shaved ice, sweetened fruits, beans, jellies, milk, and delicious toppings."
+      "description": "A refreshing treat made with shaved ice, sweetened fruits, beans, jellies, milk, and delicious toppings.",
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/458034f1c85c7ce7f20a54ff32fbc9355e469c68/halo_halo.jpg",
       "prepTimeMinutes": 25,
       "cookTimeMinutes": 0,
@@ -59,7 +59,7 @@
     {
       "id": 3,
       "name": "Ube Halaya",
-      "description": "A sweet delicacy made from purple yam, milk, and butter, known for its rich and creamy texture." ,     
+      "description": "A sweet delicacy made from purple yam, milk, and butter, known for its rich and creamy texture.",     
       "image": "https://raw.githubusercontent.com/yelizrei-coder/himarie-recipes/9b701e0ae36c415fdc754f542899848c379e4dfb/ube_halaya.jpg",
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 40,
